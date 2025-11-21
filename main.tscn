@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://be23n5r6rta73"]
+
+[ext_resource type="PackedScene" uid="uid://bgbdti8wtfyum" path="res://Background/Background.tscn" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://chi3welc5krv2" path="res://Player/player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://drghfkj8tmum3" path="res://Player/yarn.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://oa83s3bb54dc" path="res://Enemies/Enemy.tscn" id="4_1bvp3"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Background" parent="." instance=ExtResource("1_h2yge")]
+player_path = NodePath("../Player")
+
+[node name="Player" parent="." instance=ExtResource("1_ig7tw")]
+position = Vector2(317, 245)
+gravity_scale = 0.0
+ROTATION_SPEED = 4.0
+bullet_scene = ExtResource("2_0xm2m")
+
+[node name="Enemy" parent="." instance=ExtResource("4_1bvp3")]
+position = Vector2(183, 177)

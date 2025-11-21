@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://drghfkj8tmum3"]
+
+[ext_resource type="Script" uid="uid://bnf4x05xcui6o" path="res://Player/yarn.gd" id="1_44h7n"]
+[ext_resource type="Texture2D" uid="uid://cghacdnip0bc6" path="res://Player/YARN.png" id="1_444ya"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_44h7n"]
+radius = 6.0
+
+[node name="Yarn" type="RigidBody2D"]
+gravity_scale = 0.0
+script = ExtResource("1_44h7n")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_444ya")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1)
+shape = SubResource("CircleShape2D_44h7n")
